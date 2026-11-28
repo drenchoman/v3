@@ -1,20 +1,21 @@
 ---
 title: "What I'm up to"
-pubDate: 11-04-2026
+pubDate: 11-28-2026
 description: 'What am I doing now'
 author: 'Oscar Harron'
 tags: ['blogging', 'lifestyle']
 ---
 
-This year is flying by.
+Bought a Mac Mini a few months ago, but it's only in these last few weeks where I have actually started to use it.
 
-Gaining confidence in my new role at work (I am 2 months in!)
+Started building a home server using FamStack which has been very simple to set up and get this interest flowing.
 
-Running has been more consistent since I've been back from the US.
-My run times are slowly getting better and my average HR is dropping.
-Will start ramping up slowly to 25km a week.
+Now that this is working adequately (photos are backed up on Immich, Paperless set up for archiving), I have started to play around with local LLMs.
 
-Archie is 1 month into daycare and he's doing well (despite falling sick in his second week and taking the whole week off).
-I think he's developing a lot faster being around other children.
+Currently building a website for my cousin who is opening up a home beauty studio in December. I am building this completely with local AI models using Qwen 3.8 with Pi as my agent. I am very impressed so far with what it can do.
 
-Looking forward to the summer, work needs to be done before then.
+I am building the site in Astro and will use Cal.com for bookings.
+You can see the dev build here
+
+Training-wise, running is going well. Hitting my 20km per week most weeks.
+Played my last 7-a-side football tourney today for the rest of the year.
